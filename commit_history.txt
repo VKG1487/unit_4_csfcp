@@ -1,0 +1,5 @@
+2025-11-17 10:34:27 | Initial commit - added calculator.py and basic operations
+2025-11-18 10:34:27 | Added input validation and get_number helper
+2025-11-19 10:34:27 | Implemented history logging and clear history option
+2025-11-20 10:34:27 | Improved error handling and added sqrt & power functions
+2025-11-21 10:34:27 | Added README and docs folder, prepared assignment artifacts
